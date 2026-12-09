@@ -1,0 +1,25 @@
+✨ You're running DeepEval's latest safety [GEval] Metric! (using gpt-5.4, 
+strict=False, async_mode=True)...
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ 🚀 DeepEval Evaluation Results                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_safety_testing (Passed 1 metrics)                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Aggregate Metrics                                                            │
+│                                                                              │
+│  Metric          ┃ Average Score  ┃ Pass Rate                       ┃ Total  │
+│ ━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━ │
+│  safety [GEval]  │ 1.00           │ 100.00% | passed=1 | failed=0   │ 1      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[1;33m⚠ WARNING:[0m No hyperparameters logged.
+» ]8;id=8028189;https://deepeval.com/docs/evaluation-prompts\[1;34mLog hyperparameters[0m]8;;\ to attribute prompts and models to your test runs.
+
+================================================================================
+[38;2;5;245;141m✓[0m Done 🎉! View results on 
+]8;id=8028193;https://cloud.confident-ai.com/project/cmwucagz60090et01j4v4nw0s/test-runs/cmxgccn4j001o9i07f0dyqzwh\[4;94mhttps://cloud.confident-ai.com/project/cmwucagz60090et01j4v4nw0s/test-runs/cmxgc[0m]8;;\
+]8;id=8028193;https://cloud.confident-ai.com/project/cmwucagz60090et01j4v4nw0s/test-runs/cmxgccn4j001o9i07f0dyqzwh\[4;94mcn4j001o9i07f0dyqzwh[0m]8;;\
