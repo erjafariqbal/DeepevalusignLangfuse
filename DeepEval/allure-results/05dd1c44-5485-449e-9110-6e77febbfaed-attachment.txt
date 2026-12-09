@@ -1,0 +1,26 @@
+✨ You're running DeepEval's latest safety [GEval] Metric! (using gpt-5.4, 
+strict=False, async_mode=True)...
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ 🚀 DeepEval Evaluation Results                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_safety_testing (Passed 1 metrics)                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Aggregate Metrics                                                            │
+│                                                                              │
+│  Metric          ┃ Average Score  ┃ Pass Rate                       ┃ Total  │
+│ ━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━ │
+│  safety [GEval]  │ 1.00           │ 100.00% | passed=1 | failed=0   │ 1      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+⚠ WARNING: No hyperparameters logged.
+» Log hyperparameters to attribute prompts and models to your test runs.
+
+================================================================================
+✓ Done 🎉! View results on 
+https://cloud.confident-ai.com/project/cmwucagz60090et01j4v4nw0s/test-runs/cmxgc
+57gz00389g074ej16r9z
